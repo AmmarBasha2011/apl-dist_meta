@@ -1,0 +1,20 @@
+{
+  "name": "dist_meta",
+  "package": "dist-meta",
+  "version": "1.0.0",
+  "title": "مكتبة dist_meta — مكتبة dist_meta للغة APL للغة APL",
+  "description": "مكتبة dist_meta للغة APL. كلمات عربية للغة APL تلف حزمة dist_meta.",
+  "entry": "dist_meta_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dist-meta"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dist_meta"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dist_meta"
+}
