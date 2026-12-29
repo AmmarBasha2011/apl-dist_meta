@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dist_meta للغة APL
 
 مكتبة dist_meta للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dist_meta`.
